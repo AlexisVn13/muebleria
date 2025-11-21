@@ -1,0 +1,237 @@
+/* styles/header.css */
+.header {
+    background-color: #D5CFC4;
+    padding: 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    height: 77px;
+    position: relative;
+}
+
+.header-container {
+    max-width: 1440px;
+    width: 100%;
+    height: 100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    position: relative;
+}
+
+/* Logo - 113x113 en posición x47 y-18 (se sale del header hacia arriba) */
+.logo {
+    position: absolute;
+    left: 47px;
+    top: -18px;
+    width: 113px;
+    height: 113px;
+    z-index: 10;
+}
+
+.logo img {
+    width: 113px;
+    height: 113px;
+    display: block;
+    object-fit: contain;
+}
+
+/* Buscador - 500x62 en x477 y7 */
+.search-bar {
+    position: absolute;
+    left: 477px;
+    top: 7px;
+    width: 500px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 31px;
+    padding: 0 1.5rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.search-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 0.75rem;
+    opacity: 0.5;
+    flex-shrink: 0;
+}
+
+.search-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    font-family: 'Caudex', serif;
+    background: transparent;
+    color: #2c2c2c;
+    height: 100%;
+}
+
+.search-input::placeholder {
+    color: #999;
+}
+
+/* Iconos del header */
+.header-icons {
+    position: absolute;
+    right: 2rem;
+    top: 23px;
+    display: flex;
+    gap: 33px; /* espacio entre iconos: 1273-1208=65, 1337-1273=64, promedio ~33px gap */
+    align-items: center;
+}
+
+.icon-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s;
+    width: 32px;
+    height: 32px;
+}
+
+.icon-link:hover {
+    opacity: 0.7;
+}
+
+.icon-link img {
+    width: 32px;
+    height: 32px;
+    display: block;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1440px) {
+    .header-container {
+        padding: 0 1rem;
+    }
+    
+    .logo {
+        left: 1rem;
+    }
+    
+    .search-bar {
+        left: 50%;
+        transform: translateX(-50%);
+        width: 450px;
+    }
+    
+    .header-icons {
+        right: 1rem;
+    }
+}
+
+@media (max-width: 1024px) {
+    .search-bar {
+        width: 400px;
+    }
+    
+    .header-icons {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        height: 70px;
+        padding: 0;
+    }
+
+    .header-container {
+        height: 70px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 1rem;
+        gap: 1rem;
+    }
+    
+    /* Logo a la izquierda */
+    .logo {
+        position: static;
+        transform: none;
+        width: 60px;
+        height: 60px;
+        flex-shrink: 0;
+    }
+    
+    .logo img {
+        width: 60px;
+        height: 60px;
+    }
+    
+    /* Ocultar la barra de búsqueda completa */
+    .search-bar {
+        display: none;
+    }
+    
+    /* Iconos a la derecha en una fila */
+    .header-icons {
+        position: static;
+        display: flex;
+        gap: 1.2rem;
+        align-items: center;
+        flex-shrink: 0;
+    }
+    
+    /* Agregar ícono de búsqueda al inicio de los iconos */
+    .header-icons::before {
+        content: '';
+        display: block;
+        width: 28px;
+        height: 28px;
+        background-image: url('../assets/buscar.png');
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+        cursor: pointer;
+        opacity: 0.7;
+        transition: opacity 0.2s;
+    }
+    
+    .header-icons::before:hover {
+        opacity: 1;
+    }
+    
+    .icon-link img {
+        width: 28px;
+        height: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        height: 60px;
+    }
+    
+    .header-container {
+        height: 60px;
+        padding: 0 0.8rem;
+        gap: 0.8rem;
+    }
+    
+    .logo {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .logo img {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .header-icons {
+        gap: 1rem;
+    }
+    
+    .header-icons::before {
+        width: 24px;
+        height: 24px;
+    }
+    
+    .icon-link img {
+        width: 24px;
+        height: 24px;
+    }
+}

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nordik Home</title>
+    <link rel="stylesheet" href="styles/estilos.css">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/carousel.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <style>
+      body {
+          background-color: #FAF8F3;
+      }
+    </style>
+</head>
+<body>
+    <!-- Incluir Header -->
+    <div data-include="components/header.html"></div>
+    
+    <!-- Incluir Menu -->
+    <div data-include="components/menu.html"></div>
+    
+    <!-- Contenido Principal -->
+    <main class="main-content">
+        
+        
+        <section class="carousel" aria-label="Carrusel de ofertas">
+            <div class="carousel-container">
+                <div class="carousel-viewport">
+                    <ul class="carousel-track">
+                        <li class="carousel-slide">
+                            <img src="assets/m1.jpg" alt="Producto 1">
+                            <!-- <div class="slide-caption">Oferta: Sillón Nordik -20%</div> -->
+                        </li>
+                        <li class="carousel-slide">
+                            <img src="assets/m2.jpeg" alt="Producto 2">
+                            <!-- <div class="slide-caption">Mesa de comedor - Envío gratis</div> -->
+                        </li>
+                        <li class="carousel-slide">
+                            <img src="assets/m3.jpg" alt="Producto 3">
+                            <!-- <div class="slide-caption">Pack escritorio + silla</div> -->
+                        </li>
+                        <li class="carousel-slide">
+                            <img src="assets/m4.jpeg" alt="Producto 4">
+                            <!-- <div class="slide-caption">Sofá cama -15%</div> -->
+                        </li>
+                        <li class="carousel-slide">
+                            <img src="assets/m5.jpeg" alt="Producto 5">
+                            <!-- <div class="slide-caption">Armario modular -20%</div> -->
+                    </ul>
+                </div>
+            </div>
+
+            <div class="carousel-dots" role="tablist" aria-label="Paginación del carrusel">
+                <button class="dot active" aria-label="Ir a la diapositiva 1"></button>
+                <button class="dot" aria-label="Ir a la diapositiva 2"></button>
+                <button class="dot" aria-label="Ir a la diapositiva 3"></button>
+                <button class="dot" aria-label="Ir a la diapositiva 4"></button>
+                <button class="dot" aria-label="Ir a la diapositiva 5"></button>
+            </div>
+        </section>
+        
+        <!-- <section class="content">
+            <h1>Explora Espacios</h1>
+            <li class="content-item">
+                <img src="assets/habitacion.jpg" alt="Habitación Nordik" loading="lazy" href="assets/recamaras.html">
+                <h2>Recamara</h2>
+            </li>
+            <li class="content-item">
+                <img src="assets/sillas.jpg" alt="Sala Nordik" loading="lazy" href="assets/sillas.html">
+                <h2>Sala</h2>
+                </li>
+            <li class="content-item">
+                <img src="assets/comedor.jpg" alt="Comedor Nordik" loading="lazy" href="assets/comedores.html">
+                <h2>Comedor</h2>
+        </section> -->
+        
+        <section class="explore">
+          <h2 class="explore-title">Explora por espacios</h2>
+          
+          <ul class="explore-grid" aria-label="Categorías de espacios">
+            <li class="card">
+              <a href="pages/recamaras.html">
+                <img src="assets/recamara.jpg" alt="Recámara Nordik" loading="lazy">
+                <div class="card-title">Recámara</div>
+              </a>
+            </li>
+            
+            <li class="card">
+              <a href="pages/salas.html">
+                <img src="assets/sala.jpg" alt="Sala Nordik" loading="lazy">
+                <div class="card-title">Sala</div>
+              </a>
+            </li>
+            
+            <li class="card">
+              <a href="pages/comedores.html">
+                <img src="assets/comedor.jpg" alt="Comedor Nordik" loading="lazy">
+                <div class="card-title">Comedor</div>
+              </a>
+            </li>
+            
+            <li class="card">
+              <a href="pages/homeoffice.html">
+                <img src="assets/home_office.jpg" alt="Home Office" loading="lazy">
+                <div class="card-title">Home Office</div>
+              </a>
+            </li>
+
+            <li class="card">
+              <a href="pages/sofas.html">
+                <img src="assets/sofas.jpg" alt="Sofás" loading="lazy">
+                <div class="card-title">Sofás</div>
+              </a>
+            </li>
+
+            <li class="card">
+              <a href="pages/sillas.html">
+                <img src="assets/sillas.jpg" alt="Sillas" loading="lazy">
+                <div class="card-title">Sillas</div>
+              </a>
+            </li>
+
+            <li class="card">
+              <a href="pages/mesas.html">
+                <img src="assets/mesas.jpg" alt="Mesas" loading="lazy">
+                <div class="card-title">Mesas</div>
+              </a>
+            </li>
+
+            <li class="card">
+              <a href="pages/camas.html">
+                <img src="assets/camas.jpg" alt="Camas" loading="lazy">
+                <div class="card-title">Camas</div>
+              </a>
+            </li>
+          </ul>
+        </section>
+    </main>
+    
+    <!-- Incluir Footer -->
+    <div data-include="components/footer.html"></div>
+    
+    <!-- Script para incluir componentes PRIMERO -->
+    <script src="js/include.js"></script>
+    
+    <!-- Scripts del carrusel DESPUÉS -->
+    <script src="js/main.js"></script>
+    <script src="js/carousel.js"></script>
+</body>
+</html>

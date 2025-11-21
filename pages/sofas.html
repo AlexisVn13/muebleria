@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sofás - Nordik Home</title>
+    <link rel="stylesheet" href="../styles/estilos.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/carousel.css">
+    <link rel="stylesheet" href="../styles/header.css">
+    <style>
+      body {
+          background-color: #FAF8F3;
+      }
+    </style>
+</head>
+<body>
+    <!-- Incluir Header -->
+    <div data-include="../components/header.html"></div>
+    <main class="products-page">
+      <!-- SIDEBAR CON FILTROS -->
+      <aside class="sidebar" id="sidebar">
+        <h3>Filtrar</h3>
+        
+        <details>
+          <summary>Categorías</summary>
+          <ul>
+            <li><a href="#">Sofás</a></li>
+            <li><a href="#">Salas</a></li>
+            <li><a href="#">Comedor</a></li>
+            <li><a href="#">Recámaras</a></li>
+            <li><a href="#">Mesas</a></li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Descuentos</summary>
+          <ul>
+            <li><a href="#">10% - 20%</a></li>
+            <li><a href="#">20% - 30%</a></li>
+            <li><a href="#">30% o más</a></li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Marcas</summary>
+          <ul>
+            <li><a href="#">Nordik</a></li>
+            <li><a href="#">Moderna</a></li>
+            <li><a href="#">Classic Home</a></li>
+            <li><a href="#">Urban Living</a></li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Tamaño</summary>
+          <ul>
+            <li><a href="#">Pequeño</a></li>
+            <li><a href="#">Mediano</a></li>
+            <li><a href="#">Grande</a></li>
+            <li><a href="#">Extra Grande</a></li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Color</summary>
+          <ul>
+            <li><a href="#">Beige</a></li>
+            <li><a href="#">Gris</a></li>
+            <li><a href="#">Negro</a></li>
+            <li><a href="#">Azul</a></li>
+            <li><a href="#">Verde</a></li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Precios</summary>
+          <ul>
+            <li><a href="#">Hasta $5,000</a></li>
+            <li><a href="#">$5,000 - $10,000</a></li>
+            <li><a href="#">$10,000 - $20,000</a></li>
+            <li><a href="#">Más de $20,000</a></li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Calificación</summary>
+          <ul>
+            <li><a href="#">⭐⭐⭐⭐⭐ 5 estrellas</a></li>
+            <li><a href="#">⭐⭐⭐⭐ 4 estrellas o más</a></li>
+            <li><a href="#">⭐⭐⭐ 3 estrellas o más</a></li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Tipo de producto</summary>
+          <ul>
+            <li><a href="#">Sofá individual</a></li>
+            <li><a href="#">Sofá de 2 plazas</a></li>
+            <li><a href="#">Sofá de 3 plazas</a></li>
+            <li><a href="#">Sofá modular</a></li>
+            <li><a href="#">Sillón</a></li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Acabado</summary>
+          <ul>
+            <li><a href="#">Tela</a></li>
+            <li><a href="#">Piel</a></li>
+            <li><a href="#">Terciopelo</a></li>
+            <li><a href="#">Lino</a></li>
+          </ul>
+        </details>
+      </aside>
+
+      <!-- CONTENIDO DE PRODUCTOS -->
+      <section class="products-content">
+        <!-- Botón para abrir filtros en móvil -->
+        <button class="filter-toggle" id="filterToggle">Filtrar productos</button>
+        
+        <!-- Contenedor colapsable del sidebar en móvil -->
+        <div class="sidebar-mobile-wrapper" id="sidebarMobileWrapper">
+          <!-- El sidebar se moverá aquí en móvil mediante JavaScript -->
+        </div>
+        
+        <h1 class="page-title">Sofás</h1>
+
+        <ul class="product-grid" aria-label="Listado de sofás">
+          <!-- Producto 1 -->
+          <li class="product-card">
+            <a href="product.html">
+              <figure>
+                <img src="../assets/sofa1.jpeg" alt="Sofá de tela beige" loading="lazy">
+              </figure>
+              <div class="product-info">
+                <div class="product-name">Sofá de tela beige</div>
+                <div class="product-price">$9,998</div>
+              </div>
+            </a>
+          </li>
+
+          <!-- Producto 2 -->
+          <li class="product-card">
+            <a href="product.html">
+              <figure>
+                <img src="../assets/sofa2.jpg" alt="Sofá modular gris" loading="lazy">
+              </figure>
+              <div class="product-info">
+                <div class="product-name">Sofá modular gris</div>
+                <div class="product-price">$12,500</div>
+              </div>
+            </a>
+          </li>
+
+          <!-- Producto 3 -->
+          <li class="product-card">
+            <a href="product.html">
+              <figure>
+                <img src="../assets/sofa3.jpeg" alt="Sofá esquinero" loading="lazy">
+              </figure>
+              <div class="product-info">
+                <div class="product-name">Sofá esquinero</div>
+                <div class="product-price">$15,999</div>
+              </div>
+            </a>
+          </li>
+
+          <!-- Producto 4 -->
+          <li class="product-card">
+            <a href="product.html">
+              <figure>
+                <img src="../assets/sofa4.jpg" alt="Sofá cama" loading="lazy">
+              </figure>
+              <div class="product-info">
+                <div class="product-name">Sofá cama</div>
+                <div class="product-price">$11,200</div>
+              </div>
+            </a>
+          </li>
+
+          <!-- Producto 5 -->
+          <li class="product-card">
+            <a href="product.html">
+              <figure>
+                <img src="../assets/sofa5.jpg" alt="Sofá minimalista" loading="lazy">
+              </figure>
+              <div class="product-info">
+                <div class="product-name">Sofá minimalista</div>
+                <div class="product-price">$8,750</div>
+              </div>
+            </a>
+          </li>
+
+          <!-- Producto 6 -->
+          <li class="product-card">
+            <a href="product.html">
+              <figure>
+                <img src="../assets/sofa6.jpg" alt="Sofá de terciopelo" loading="lazy">
+              </figure>
+              <div class="product-info">
+                <div class="product-name">Sofá de terciopelo</div>
+                <div class="product-price">$13,800</div>
+              </div>
+            </a>
+          </li>
+
+          <!-- Producto 7 -->
+          <li class="product-card">
+            <a href="product.html">
+              <figure>
+                <img src="../assets/sofa7.jpg" alt="Sofá chesterfield" loading="lazy">
+              </figure>
+              <div class="product-info">
+                <div class="product-name">Sofá chesterfield</div>
+                <div class="product-price">$18,500</div>
+              </div>
+            </a>
+          </li>
+
+          <!-- Producto 8 -->
+          <li class="product-card">
+            <a href="product.html">
+              <figure>
+                <img src="../assets/sofa8.jpeg" alt="Sofá reclinable" loading="lazy">
+              </figure>
+              <div class="product-info">
+                <div class="product-name">Sofá reclinable</div>
+                <div class="product-price">$14,999</div>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- Incluir Footer -->
+    <div data-include="../components/footer.html"></div>
+    
+    <!-- Script para incluir componentes PRIMERO -->
+    <script src="../js/include.js"></script>
+    
+    <!-- Scripts del carrusel DESPUÉS -->
+    <script src="../js/main.js"></script>
+    <script src="../js/carousel.js"></script>
+    
+    <!-- Script para el filtro móvil -->
+    <script>
+      const filterToggle = document.getElementById('filterToggle');
+      const sidebar = document.getElementById('sidebar');
+      const sidebarMobileWrapper = document.getElementById('sidebarMobileWrapper');
+      
+      // Mover el sidebar al contenedor móvil cuando la pantalla es pequeña
+      function handleResponsive() {
+        if (window.innerWidth <= 768) {
+          // Mover sidebar al wrapper móvil
+          if (!sidebarMobileWrapper.contains(sidebar)) {
+            sidebarMobileWrapper.appendChild(sidebar);
+          }
+        } else {
+          // Devolver sidebar a su posición original
+          if (sidebarMobileWrapper.contains(sidebar)) {
+            document.querySelector('.products-page').insertBefore(sidebar, document.querySelector('.products-content'));
+          }
+          // Asegurar que el wrapper esté cerrado
+          sidebarMobileWrapper.classList.remove('active');
+          filterToggle.classList.remove('active');
+        }
+      }
+      
+      // Ejecutar al cargar y al cambiar tamaño
+      handleResponsive();
+      window.addEventListener('resize', handleResponsive);
+      
+      // Toggle del filtro
+      filterToggle.addEventListener('click', () => {
+        sidebarMobileWrapper.classList.toggle('active');
+        filterToggle.classList.toggle('active');
+      });
+    </script>
+</body>
+</html>
